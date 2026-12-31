@@ -1,6 +1,6 @@
 # 🤖 AI Chatbot Using Devlop RAG Model
 
-> An extrmely intelligent, extensible, and high-performance conversational AI chatbot built with modern web technologies, LLM integrations, and Retrieval-Augmented Generation (RAG) for querying custom documents.
+> An extrmely and submissive intelligent, extensible, and high-performance conversational AI chatbot built with modern web technologies, LLM integrations, and Retrieval-Augmented Generation (RAG) for querying custom documents.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
